@@ -1,0 +1,367 @@
+@media screen and (min-width:1920px) {
+    *{
+        margin: 0;
+        padding: 0;
+    }
+
+    body{
+        display: flex;
+        flex-direction: column;   
+        min-height: 100vh;       
+        margin: 0;
+        background-image: url(/imgs/BackGroundPAge.png);
+        background-size: cover;
+    }
+   
+    header{
+        width: 100%;
+        height: 40px;
+        background-color: #25185D;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+   main{
+    flex: 1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 0;
+   }
+
+   footer{
+    width: 100%;
+    height: 300px;
+    background-color: #150E37;
+   }
+
+   .HeaderContainer{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   }
+
+   .HeaderNav{
+    width: 60%;
+    display: flex;
+    justify-content: space-around;
+   }
+
+   .HeaderLink{
+    font-family: Abel;
+    text-decoration: none;
+    color: white;
+    font-weight: lighter;
+    font-size: 24px;
+   }
+
+   .MainCastomizeList{
+    display: flex;
+    justify-content: start;
+    position: relative;
+    right: 0px;
+    transition: 0.3s;
+   }
+
+   .MainConstomize{
+    width: 580px;
+    height: 470px;
+    padding: 40px;
+    background-color: #3C3535;
+    position: absolute;
+    transition: 0.5s;
+    left: 660px;
+    display: grid;
+    justify-content: start;
+    align-items: start;
+    overflow-x: hidden;
+    overflow-y: hidden;
+   }
+
+   h1{
+    font-family: Abel;
+    font-weight: bold;
+    font-size: 48px;
+    color: white;
+    transition: 0.5s;
+   }
+
+   .MainWelcomeBlock{
+    width: 660px;
+    height: 550px;
+    background-color: #25185D;
+    position: absolute;
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    transition: 0.3s;
+    left: 660px;
+   }
+
+   img{
+    pointer-events: none;
+   }
+
+   #BtnCast,#BtnCreate{
+    width: 360px;
+    height: 60px;
+    color: white;
+    font-size: 36px;
+    background-color: #606060;
+    border: none;
+    outline: none;
+    position: absolute;
+   }
+
+   #BtnCast:active{
+    transition: 0.2s;
+    background-color: #424242;
+   }
+
+   #BtnCreate{
+    padding: 0;
+   }
+
+   .MainBtns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    font-family: Abel;
+   }
+
+   input:focus{
+    background-color: #3c3783;
+   }
+
+   .MainCastomizeName,.MainCastomizeID,.MainCastomizeDate,.MainCastomizeDesk,.MainCastomizeUserCount,.MainCastomizeotifications{
+    width: 620px;
+    height:450px;
+    display: grid;
+    grid-template-rows:150px 30px 350px;
+    grid-template-columns: 580px;
+    justify-content: start;
+    align-items: center;
+    transition: 0.3s;
+   }
+
+   .MainCastomizeFormat{
+    width: 620px;
+    height:450px;
+    display: grid;
+    grid-template-rows:100px 20px 200px;
+    grid-template-columns: 580px;
+    justify-content: start;
+    align-items: center;
+    transition: 0.3s;
+   }
+
+   .MainCastomizeTitle{
+    width: 620px;
+    height:500px;
+    display: grid;
+    justify-content: start;
+    align-items: center;
+    transition: 0.3s;
+   }
+
+   input::placeholder{
+    font-family: Inconsolata;
+    font-weight: lighter;
+    padding-left: 140px;
+    color: rgba(255, 255, 255, 0.247);
+   }
+
+   .CastomizeText{
+    font-family: Abel;
+    color: white;
+    font-size: 24px;
+    background-color: #302B2B;
+    padding: 10px;
+   }
+
+   .SettingTitle{
+    font-family: Inconsolata;
+    font-weight: bold;
+    font-size: 40px;
+    color: white;
+   }
+
+   .ProName{
+    width: 480px;
+    height: 100px;
+    border: none;
+    outline:none;
+    display: flex;
+    justify-items: center;
+    font-family: Inconsolata;
+    font-weight: lighter;
+    font-size: 40px;
+    color: white;
+    background-color: #4D47A7;
+   }
+
+   .DeskText{
+    width: 80%;
+    height: 120px;
+    font-family: Abel;
+    font-size: 24px;
+    outline: none;
+    padding: 20px;
+    resize: none;
+    margin-top: 40px;
+   }
+
+   #ProDate{
+    font-family:Inconsolata;
+    font-weight: lighter;
+    display: flex;
+    justify-content: center;
+   }
+
+   .swipeLeft{
+    width: 20px;
+    height: 27px;
+    background-image: url(/imgs/arrow.svg);
+    background-size: cover;
+    background-color: #8D8D8D;
+    border: none;
+    outline: none;
+   }
+
+    .swipeRight{
+    width: 20px;
+    height: 27px;
+    background-image: url(/imgs/arrow.svg);
+    background-size: cover;
+    background-color: #8D8D8D;
+    border: none;
+    outline: none;
+   }
+
+   .swipeLeft:active{
+    background-color: #5a5a5a;
+   }
+
+    .swipeRight:active{
+    background-color: #5a5a5a;
+   }
+
+   .swipeRight{
+    transform: rotate(180deg);
+   }
+
+   .TextBtnsContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+   }
+
+   .CatsInp{
+    width: 240px;
+    height: 40px;
+    background-color: #4D47A7;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    overflow: hidden;
+   }
+
+   .FormTrack{
+    font-family:Abel;
+    font-size: 24px;
+    color: white;
+}
+
+.FormTracking{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.BtnAD{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.swipe{
+    width: 20px;
+    height: 27px;
+    background-color: #8D8D8D;
+    border: none;
+    outline: none;
+}
+
+#swipeUp{
+    background-image: url(/imgs/arrow.svg);
+    background-size: cover;
+    transform: rotate(90deg);
+}
+
+#swipeDown{
+    background-image: url(/imgs/arrow.svg);
+    background-size: cover;
+    transform: rotate(270deg);
+}
+
+.ImgsView{
+    width: 340px;
+    height: 140px;
+    display: flex;
+    gap: 5px;
+    align-items: end;
+    overflow: hidden;
+}
+
+#ImgsView{
+    display: grid;
+    align-items: center;
+    position: relative;
+    top: 0px;
+    transition: 0.3s;
+}
+
+.Formlist{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 0px;
+    transition: 0.3s;
+}
+
+#Dialog{
+    width: 100%;
+    height: 70vh;
+    position: relative;
+    z-index: 1;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(27, 27, 27, 0.541);
+    border:none
+}
+
+.FotoMini{
+    width: 300px;
+    height: 140px;
+    transform: scale(1);
+}
+
+#Foto{
+   transform: scale(2.0);
+}
+
+#Zoom{
+    width: 20px;
+    height: 20px;
+    border: none;
+    background-image: url(/imgs/Zoom.svg);
+}
+}

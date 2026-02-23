@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imgs/Ico.ico" type="image/x-icon">
+    <title>Create project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abel&family=Inconsolata:wght@200..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <section class="HeaderContainer">
+            <img src="/imgs/MainLogo.svg" alt="Logo">
+            <nav class="HeaderNav">
+                <a href="#" class="HeaderLink">main</a>
+                <a href="#" class="HeaderLink">projects</a>
+                <a href="#" class="HeaderLink">blog</a>
+                <a href="#" class="HeaderLink">about</a>
+                <a href="#" class="HeaderLink">profile</a>
+            </nav>
+        </section>
+    </header>
+    <main>
+        <dialog id="Dialog">
+               <img id="Foto" src="/imgs/Scrum.png" alt="Foto">             
+        </dialog>
+        <section class="MainConstomize" id="MainConstomize">
+            <article class="MainCastomizeTitle" id="MainCastomizeTitle">
+                <h1 id="Title">Customize your project</h1>
+            </article>
+            <section class="MainCastomizeList" id="MainCastomizeList">
+                <article class="MainCastomizeName">
+                    <h2 class="SettingTitle">Project name</h2>
+                    <input type="text" class="ProName" id="ProName" minlength="3" maxlength="15" placeholder="enter name">
+                    <section class="TextBtnsContainer">
+                        <p class="CastomizeText">Enter the project name The project <br> name should 
+                            be simple, clear, and <br> 
+                            reflect the essence of the project tracking
+                        </p>
+                        <article class="BtnLR">
+                            <button class="swipeLeft"></button>
+                            <button class="swipeRight" ></button>
+                        </article>
+                    </section>
+                </article>
+                <article class="MainCastomizeID">
+                    <h2 class="SettingTitle">Project ID</h2>
+                    <input type="text" class="ProName" id="ProID" minlength="10" maxlength="10" placeholder="enter ID">
+                    <section class="TextBtnsContainer">
+                        <p class="CastomizeText">
+                            Enter the project ID The project ID <br>
+                            must be 10 characters long and consist <br> 
+                            of Latin letters and numbers
+                        </p>
+                        <article class="BtnLR">
+                            <button class="swipeLeft"></button>
+                            <button class="swipeRight" ></button>
+                        </article>
+                    </section>
+                </article>
+                <article class="MainCastomizeDate">
+                    <h2 class="SettingTitle">Deadline date</h2>
+                    <input type="date" class="ProName" id="ProDate" placeholder="ДД.ММ.ГГГГ">
+                    <section class="TextBtnsContainer">
+                        <p class="CastomizeText">
+                            Specify the end date of the project <br> 
+                            implementation period The deadline must <br> 
+                            be set no earlier than today
+                        </p>
+                        <article class="BtnLR">
+                            <button class="swipeLeft"></button>
+                            <button class="swipeRight" ></button>
+                        </article>
+                    </section>
+                </article>
+                <article class="MainCastomizeDesk">
+                    <h2 class="SettingTitle"> Project Description</h2>
+                    <textarea class="DeskText" name="Descript" id="ProDesk" minlength="100" maxlength="250"></textarea>
+                    <section class="TextBtnsContainer">
+                        <p class="CastomizeText">
+                            Provide a project description <br>
+                            The description should detail the <br>
+                            essence of this project
+                        </p>
+                        <article class="BtnLR">
+                            <button class="swipeLeft"></button>
+                            <button class="swipeRight" ></button>
+                        </article>
+                    </section>
+                </article>
+                <article class="MainCastomizeFormat">
+                    <h2 class="SettingTitle">Select tracking format</h2>
+                    <section class="FormTracking">
+                        <article class="CatsInp" id="CatsInp">
+                            <section class="Formlist" id="Formlist">
+                                <p class="FormTrack">Gantt Chart</p>
+                                <p class="FormTrack">Scrum board</p>
+                                <p class="FormTrack">To do desk</p>
+                            </section>
+                        </article>
+                        <article class="BtnAD">
+                            <button class="swipe"   id="swipeUp"></button>
+                            <button class="swipe" id="swipeDown" ></button>
+                        </article>
+                    </section>
+                    <section class="ImgsView" >
+                        <article id="ImgsView">
+                            <img class="FotoMini" src="/imgs/Gantt.png" alt="Gantt Chart">
+                            <img class="FotoMini" src="/imgs/Scrum.png" alt="ScramBoard">
+                            <img class="FotoMini" src="/imgs/ToDo.png" alt="ToDoList">
+                        </article>
+                        <button id="Zoom"></button>
+                    </section>
+                    <section class="TextBtnsContainer">
+                        <p class="CastomizeText">
+                            Choose the tracking format that <br>
+                            is most convenient for you
+                        </p>
+                        <article class="BtnLR">
+                            <button class="swipeLeft"></button>
+                            <button class="swipeRight" ></button>
+                        </article>
+                    </section>
+                </article>
+                <article class="MainCastomizeUserCount">
+                    <h1>6</h1>
+                </article>
+                <article class="MainCastomizeotifications">
+                    <h1>7</h1>
+                </article>
+            </section>
+        </section>
+        <section class="MainWelcomeBlock" id="MainWelcomeBlock">
+            <img src="/imgs/LogoWithoutText.png" alt="planet">
+            <article class="MainBtns">
+                <button id="BtnCreate">Create Project</button>
+                <button id="BtnCast">Set up a project</button>
+            </article>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
