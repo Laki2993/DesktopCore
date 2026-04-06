@@ -1,6 +1,9 @@
     let position_list = 0;
     let position_inp = 0;
     let position_imgs = 0;
+    let position_count = 0;
+    let bool_Notification = false;
+    let CountUser = document.getElementById("CountUser");
 
     function Swipe(){
         setTimeout(function(){
@@ -57,10 +60,99 @@ document.getElementById("swipeDown").addEventListener("click",()=>{
 document.getElementById("Zoom").addEventListener("click",()=>{
     document.getElementById("Dialog").style.display = "flex";
     if(position_imgs == 0){
-        document.getElementById("Foto").src = "/imgs/Scrum.png";
+        document.getElementById("Foto").src = "/Module-3/imgs/Scrum.png";
+    }
+    if(position_imgs == 140){
+        document.getElementById("Foto").src = "/Module-3/imgs/Gantt.jpg";
+    }
+    if(position_imgs == -140){
+        document.getElementById("Foto").src = "/Module-3/imgs/ToDo.jpg";
+    }
+});
+
+document.getElementById("Dialog").addEventListener("click",()=>{
+   document.getElementById("Dialog").style.display = "none";
+});
+
+document.getElementById("swipeUpCount").addEventListener("click",()=>{
+    if(position_count !== 0){
+        position_count+=50;
+        document.getElementById("FormlistCount").style.top = position_count + "px";
+    }
+        switch (position_count) {
+        case 0:
+            CountUser.src = "/Module-3/imgs/OneUser.png";
+            break;
+
+        case -50:
+            CountUser.src = "/Module-3/imgs/TwoUser.png";
+            break;
+        
+        case -100:
+            CountUser.src = "/Module-3/imgs/ThreeUser.png";
+            break;        
+            
+        case -150:
+            CountUser.src = "/Module-3/imgs/FourUser.png";
+            break;
+
+        case -200:
+            CountUser.src = "/Module-3/imgs/FiveUser.png";
+            break;
+
+        case -250:
+            CountUser.src = "/Module-3/imgs/SixUser.png";
+            break;
+    
+        default:
+            break;
+    }
+});
+
+document.getElementById("swipeDownCount").addEventListener("click",()=>{
+    if(position_count !== -250){
+        position_count-=50;
+        document.getElementById("FormlistCount").style.top = position_count + "px";
+    }
+    switch (position_count) {
+        case 0:
+            CountUser.src = "/Module-3/imgs/OneUser.png";
+            break;
+
+        case -50:
+            CountUser.src = "/Module-3/imgs/TwoUser.png";
+            break;
+        
+        case -100:
+            CountUser.src = "/Module-3/imgs/ThreeUser.png";
+            break;        
+            
+        case -150:
+            CountUser.src = "/Module-3/imgs/FourUser.png";
+            break;
+
+        case -200:
+            CountUser.src = "/Module-3/imgs/FiveUser.png";
+            break;
+
+        case -250:
+            CountUser.src = "/Module-3/imgs/SixUser.png";
+            break;
+    
+        default:
+            break;
     }
 });
 
 
-
-
+document.getElementById("checkbox").addEventListener("click",()=>{
+    if(bool_Notification == false){
+        document.getElementById("Kolokol").src = "/Module-3/imgs/KolokolYellow.svg";
+        document.getElementById("checkbox").style.backgroundImage = "url(/Module-3/imgs/Galochka.svg)";
+        bool_Notification = true;
+    }else{
+        document.getElementById("Kolokol").src = "/Module-3/imgs/Kolokol.svg";
+        document.getElementById("checkbox").style.backgroundImage = "";
+        bool_Notification = false;
+    }
+});

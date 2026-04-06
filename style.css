@@ -9,7 +9,7 @@
         flex-direction: column;   
         min-height: 100vh;       
         margin: 0;
-        background-image: url(/imgs/BackGroundPAge.png);
+        background-image: url(/Module-3/imgs/BackGroundPAge.png);
         background-size: cover;
     }
    
@@ -25,6 +25,7 @@
    main{
     flex: 1;
     width: 100%;
+    height: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -104,6 +105,7 @@
 
    img{
     pointer-events: none;
+    image-rendering: auto;
    }
 
    #BtnCast,#BtnCreate{
@@ -138,7 +140,7 @@
     background-color: #3c3783;
    }
 
-   .MainCastomizeName,.MainCastomizeID,.MainCastomizeDate,.MainCastomizeDesk,.MainCastomizeUserCount,.MainCastomizeotifications{
+   .MainCastomizeName,.MainCastomizeID,.MainCastomizeDate,.MainCastomizeDesk{
     width: 620px;
     height:450px;
     display: grid;
@@ -149,15 +151,56 @@
     transition: 0.3s;
    }
 
-   .MainCastomizeFormat{
+   .MainCastomizeotifications{
     width: 620px;
     height:450px;
     display: grid;
-    grid-template-rows:100px 20px 200px;
+    grid-template-rows:100px 200px 140px;
     grid-template-columns: 580px;
     justify-content: start;
     align-items: center;
     transition: 0.3s;
+   }
+
+   .MainCastomizeFormat{
+    width: 620px;
+    height:450px;
+    display: grid;
+    grid-template-rows:90px 70px 150px 120px;
+    grid-template-columns: 580px;
+    justify-content: start;
+    align-items: center;
+    transition: 0.3s;
+   }
+
+   .MainCastomizeUserCount{
+    width: 620px;
+    height:450px;
+    display: grid;
+    grid-template-rows:100px 200px 170px;
+    grid-template-columns: 580px;
+    justify-content: start;
+    align-items: center;
+    transition: 0.3s;
+   }
+
+   .CountUserContainer{
+    width: 80%;
+    height: fit-content;
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+    
+   }
+
+   .FormlistCount{
+    display: grid;
+    justify-content: center;
+    align-items: start;
+    padding: 25px 0px 0px 0px;
+    gap: 20px;
+    position: relative;
+    top: 0px;
    }
 
    .MainCastomizeTitle{
@@ -226,7 +269,7 @@
    .swipeLeft{
     width: 20px;
     height: 27px;
-    background-image: url(/imgs/arrow.svg);
+    background-image: url(/Module-3/imgs/arrow.svg);
     background-size: cover;
     background-color: #8D8D8D;
     border: none;
@@ -236,7 +279,7 @@
     .swipeRight{
     width: 20px;
     height: 27px;
-    background-image: url(/imgs/arrow.svg);
+    background-image: url(/Module-3/imgs/arrow.svg);
     background-size: cover;
     background-color: #8D8D8D;
     border: none;
@@ -271,6 +314,16 @@
     overflow: hidden;
    }
 
+   .CatsInpCount{
+    width: 80px;
+    height: 80px;
+    background-color: #4D47A7;
+    display: grid;
+    justify-content: center;
+    align-content: start;
+    overflow: hidden;
+   }
+
    .FormTrack{
     font-family:Abel;
     font-size: 24px;
@@ -299,13 +352,25 @@
 }
 
 #swipeUp{
-    background-image: url(/imgs/arrow.svg);
+    background-image: url(/Module-3/imgs/arrow.svg);
     background-size: cover;
     transform: rotate(90deg);
 }
 
 #swipeDown{
-    background-image: url(/imgs/arrow.svg);
+    background-image: url(/Module-3/imgs/arrow.svg);
+    background-size: cover;
+    transform: rotate(270deg);
+}
+
+#swipeUpCount{
+    background-image: url(/Module-3/imgs/arrow.svg);
+    background-size: cover;
+    transform: rotate(90deg);
+}
+
+#swipeDownCount{
+    background-image: url(/Module-3/imgs/arrow.svg);
     background-size: cover;
     transform: rotate(270deg);
 }
@@ -315,7 +380,16 @@
     height: 140px;
     display: flex;
     gap: 5px;
-    align-items: end;
+    align-items: center;
+    overflow: hidden;
+}
+
+.ImgsViewCount{
+    width: 340px;
+    height: fit-content;
+    display: flex;
+    gap: 5px;
+    align-items: center;
     overflow: hidden;
 }
 
@@ -338,14 +412,15 @@
 
 #Dialog{
     width: 100%;
-    height: 70vh;
+    height: 769px;
     position: relative;
     z-index: 1;
     display: none;
     justify-content: center;
     align-items: center;
     background-color: rgba(27, 27, 27, 0.541);
-    border:none
+    border:none;
+    outline: none;
 }
 
 .FotoMini{
@@ -362,6 +437,19 @@
     width: 20px;
     height: 20px;
     border: none;
-    background-image: url(/imgs/Zoom.svg);
+    background-image: url(/Module-3/imgs/Zoom.svg);
+}
+
+.NotificationContainer{
+    display: flex;
+    gap: 56px;
+}
+
+.checkbox{
+    width: 130px;
+    height: 130px;
+    border-radius: 20px;
+    border: 8px solid #fff;
+    background-size: cover;
 }
 }
